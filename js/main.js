@@ -3,7 +3,6 @@
   const toggle = document.getElementById("menuToggle");
   const menu = document.getElementById("mobileMenu");
   const progress = document.getElementById("scrollProgress");
-  const particles = document.getElementById("particles");
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   function onScroll() {
@@ -43,16 +42,6 @@
   });
 
   if (!reduceMotion) {
-    const count = window.innerWidth < 700 ? 10 : 16;
-    for (let i = 0; i < count; i += 1) {
-      const dot = document.createElement("span");
-      dot.style.left = Math.random() * 100 + "%";
-      dot.style.top = Math.random() * 100 + "%";
-      dot.style.animationDelay = Math.random() * 6 + "s";
-      dot.style.animationDuration = 7 + Math.random() * 6 + "s";
-      particles.appendChild(dot);
-    }
-
     const hero = document.querySelector(".hero");
     if (hero) {
       const layers = document.querySelectorAll(".hero-blob, .hero-aura");
@@ -61,7 +50,7 @@
         const x = (event.clientX - rect.left) / rect.width - 0.5;
         const y = (event.clientY - rect.top) / rect.height - 0.5;
         layers.forEach(function (el, index) {
-          const depth = (index + 1) * 8;
+          const depth = (index + 1) * 6;
           el.style.translate = x * depth + "px " + y * depth + "px";
         });
       });
