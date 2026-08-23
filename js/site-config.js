@@ -14,19 +14,22 @@ window.SITE = {
   whatsappUrl:
     "https://wa.me/919924351820?text=" +
     encodeURIComponent("Hello, I would like to know more about your products."),
-  mapsQuery: "Madina Masjid Sanjan",
+  mapsQuery: "AJMERI FURNISHING WORK, Shop No 2, Madina Complex, Madina Masjid, Sanjan, Gujarat 396150",
   mapsUrl:
     "https://www.google.com/maps/dir/?api=1&destination=" +
-    encodeURIComponent("Madina Masjid Sanjan"),
+    encodeURIComponent(
+      "AJMERI FURNISHING WORK, Shop No 2, Madina Complex, Madina Masjid, Sanjan, Gujarat 396150"
+    ),
   mapsSearchUrl:
     "https://www.google.com/maps/search/?api=1&query=" +
-    encodeURIComponent("Madina Masjid Sanjan"),
+    encodeURIComponent(
+      "AJMERI FURNISHING WORK, Shop No 2, Madina Complex, Madina Masjid, Sanjan, Gujarat 396150"
+    ),
   addressLines: [
-    "Shop No. 1, Madina Masjid Shopping Center",
-    "Sanjan Char Rasta",
-    "Tal-Umergaon, Dist. Valsad",
-    "Gujarat - 396150, India",
+    "Shop No 2, Madina Complex",
+    "Madina Masjid, Sanjan",
+    "Gujarat 396150",
   ],
   addressOneLine:
-    "Sanjan Char Rasta, Madina Masjid Shopping Center, Shop No. 1, Tal-Umergaon, Dist. Valsad, Gujarat - 396150",
+    "AJMERI FURNISHING WORK, Shop No 2, Madina Complex, Madina Masjid, Sanjan, Gujarat 396150",
 };
