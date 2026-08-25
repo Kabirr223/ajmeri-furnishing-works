@@ -35,6 +35,6 @@
       "Gujarat 396150",
     ],
     addressOneLine:
-      "AJMERI FURNISHING WORK, Shop No 2, Madina Complex, Madina Masjid, Sanjan, Gujarat 396150",
+      "Ajmeri Furnishing Work, Shop No 2, Madina Complex, Madina Masjid, Sanjan, Gujarat 396150",
   };
 })(window);
