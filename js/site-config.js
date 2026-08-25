@@ -22,19 +22,24 @@
       accessories: wa("Hello, I would like to know more about sleep accessories."),
       foam: wa("Hello, I would like to know more about PU foam."),
     },
-    mapsQuery: "Madina Masjid Sanjan",
+    mapsQuery: "AJMERI FURNISHING WORK, Shop No 2, Madina Complex, Madina Masjid, Sanjan, Gujarat 396150",
     mapsUrl:
       "https://www.google.com/maps/dir/?api=1&destination=" +
-      encodeURIComponent("Madina Masjid Sanjan"),
+      encodeURIComponent(
+        "AJMERI FURNISHING WORK, Shop No 2, Madina Complex, Madina Masjid, Sanjan, Gujarat 396150"
+      ),
     mapsSearchUrl:
       "https://www.google.com/maps/search/?api=1&query=" +
-      encodeURIComponent("Madina Masjid Sanjan"),
+      encodeURIComponent(
+        "AJMERI FURNISHING WORK, Shop No 2, Madina Complex, Madina Masjid, Sanjan, Gujarat 396150"
+      ),
     addressLines: [
+      "AJMERI FURNISHING WORK",
       "Shop No 2, Madina Complex",
       "Madina Masjid, Sanjan",
       "Gujarat 396150",
     ],
     addressOneLine:
-      "Ajmeri Furnishing Work, Shop No 2, Madina Complex, Madina Masjid, Sanjan, Gujarat 396150",
+      "AJMERI FURNISHING WORK, Shop No 2, Madina Complex, Madina Masjid, Sanjan, Gujarat 396150",
   };
 })(window);
